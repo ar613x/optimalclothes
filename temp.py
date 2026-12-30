@@ -29,7 +29,7 @@ final = '''<!DOCTYPE html>
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AR613 | Ali's Corner</title>
+    <title>Full Clothes List</title>
 <link rel="stylesheet" href="style.css">
 <link rel="icon" type="image/x-icon" href="/icoar.ico">
 <script src="js.js" defer></script>
@@ -38,16 +38,18 @@ final = '''<!DOCTYPE html>
 <body>
     <a href="settings.html">
         <img src="/buttonclicker/setting.png" alt="Settings" id="settingsicon">
-    </a>'''
-final += "<ol> \n \n" 
+    </a>
+    <h1>Full Clothes List</h1>
+    <p>I don't know why you'd want this, but here it is:</p>'''
+final += "<ol>" 
 for i in range(29200):
     si_c = i % 24
     c_c = (i // 24) % 18
     p_c = (i // (24 * 18)) % 12
     sh_c = (i // (24 * 18 * 12)) % 6
     final += "<li><p>"
-    final += f"Shirt Color: {colors[si_c]['name']} \n Jacket Color: {colors[c_c]['name']} \n Pant Color: {colors[p_c]['name']} \n Shoe Color: {colors[sh_c]['name']}\n"
-    final += "</p></li> \n"
+    final += f"Shirt Color: {colors[si_c]['name']} <br> Jacket Color: {colors[c_c]['name']} <br> Pant Color: {colors[p_c]['name']} <br> Shoe Color: {colors[sh_c]['name']}<br>"
+    final += "</p></li><br>"
 final += "</ol>"
 final += '''</body>
 </html>'''
